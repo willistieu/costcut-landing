@@ -1,0 +1,11 @@
+# Dependencies & system
+node_modules/
+.DS_Store
+*.log
+
+# Build output
+.output/
+.nuxt/
+
+# Ignore source code to keep secret
+frontend/
